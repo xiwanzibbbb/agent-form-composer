@@ -1,0 +1,29 @@
+{
+  "project_name": "Agent 表单成果生成器",
+  "scenario": "AI Agent 项目成果申报材料填写",
+  "pain_points": [
+    "人工填写成果说明时容易漏掉核心痛点",
+    "Agent 工作流和技术逻辑表达不够清晰",
+    "量化收益、Token 消耗和可交付成果难以统一整理"
+  ],
+  "agent_flow": [
+    "解析申报表单要求，识别痛点、核心逻辑、成果和额度消耗等评分维度",
+    "将项目背景、功能模块和使用数据整理为结构化输入",
+    "生成 100 字以上的成果说明初稿",
+    "从完整性、量化指标、Agent 协作逻辑和 Token 消耗四个维度进行自检",
+    "输出可提交的 Markdown 报告和表单粘贴版本"
+  ],
+  "deliverables": [
+    "Python CLI 工具",
+    "JSON 项目输入模板",
+    "Markdown 成果报告",
+    "自动自检规则",
+    "GitHub Actions 测试流程"
+  ],
+  "metrics": {
+    "time_saved_percent": 65,
+    "missing_info_risk_reduction_percent": 72,
+    "review_round_reduction_percent": 45,
+    "estimated_tokens": 8600
+  }
+}
